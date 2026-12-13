@@ -21,10 +21,15 @@ The APK lands in `app/build/outputs/apk/release/app-release.apk` (signed with th
 - Songs with several artists ("A, B", "A feat. B", "A x B") appear under each artist; band names like "Simon & Garfunkel" stay whole.
 - For you: shelves for Jump back in, On repeat (most played in the last 30 days), Favorites, your top artists and Recently added. Tap a cover to play that shelf.
 - Find duplicates (Settings → Library): the same song in several files, grouped; keep one and hide the rest (files are never deleted, undo in Hidden songs).
-- Backup & restore (Settings → Backup): playlists, favorites, play counts, lyrics, edits, hidden songs and settings in one JSON file. Restoring on another phone matches songs by title + artist.
+- Backup & restore (Settings → Backup): playlists (with their pictures), favorites, play counts, lyrics, edits, hidden songs, the queue and settings in one JSON file. Restoring on another phone matches songs by title + artist.
 - Sort songs by title, artist, recently added or duration. Album pages list tracks in disc/track order with numbers.
 - Playlists tab: a 2x2 grid of Favorites, Recently played, Recently added and Most played (the last three fill themselves from what you play), then your own playlists as a list with small New / Import buttons.
 - Search by All / Song / Artist / Album / Lyrics.
+- Recent searches (the last 8 that found something) show on the empty search screen.
+- Fast scroll: a handle on the right edge of long lists while they scroll; drag it to jump, with the letter beside it.
+- Folders (Playlists tab → Folders): browse music by the folder it's in.
+- Albums sort by title, artist, year or most played; playlists by your order, name, newest or size.
+- Undo bar after hiding songs or folders, removing from or clearing the queue, and deleting a playlist.
 - Genre chips above the Songs list filter by the genre tags in your files.
 - Long-press a song, album, artist or playlist for quick actions (play next, queue, favorite, add to playlist, lyrics, edit, hide).
 - Songs tab: hold a song to start selecting, tap more (or select all), then add them to a playlist or the queue, or delete them from the phone (Android asks to confirm; needs Android 11+).
@@ -43,12 +48,15 @@ The APK lands in `app/build/outputs/apk/release/app-release.apk` (signed with th
 - Remembers the queue and position after the app or phone restarts.
 - Sleep timer (moon icon): 15–90 minutes or end of song, fades out, keeps working with the app closed.
 - Playback speed and pitch (player ⋮).
+- Back / forward 10 seconds (player ⋮; the menu stays open).
+- Home screen shortcuts (long-press the icon): Resume, Shuffle all, Favorites. Quick Settings tile: play / pause.
 - Heart on the player adds to Favorites.
 
 **Lyrics**
 - Tap the cover (or the lyrics button by the heart) to show lyrics; tap beside the lines or the button again for the cover. `.lrc` files with timestamps scroll karaoke-style; tap a line to jump there.
 - Full screen (⛶ on the lyrics): big karaoke lyrics over the blurred cover. Long-press any line to share it as a picture with the cover and song name.
 - Download lyrics for all songs (Settings → Library): a background job, about one song every few seconds, that keeps going with the app closed.
+- Lyrics written inside the music file (MP3 lyrics tags) are used first; speech-to-text captions and "[Instrumental]" tags are skipped.
 - Lyrics download automatically from lrclib.net when online (Settings → Library → Download lyrics automatically): for the playing song and the next one. Synced (karaoke) lyrics when a version matches the file's length within 3 s, plain lyrics otherwise. Never overwrites lyrics you added; songs with no match are skipped for two weeks. "Search online" in the lyrics editor tries on demand. Only the title, artist and length are sent.
 
 **Sound** (⚙ Settings → Sound & equalizer)
@@ -56,9 +64,12 @@ The APK lands in `app/build/outputs/apk/release/app-release.apk` (signed with th
 - Crossfade (0–12 s): a second player starts the next song on the same audio session (so effects apply) while the first fades out on an equal-power curve; off, playback is gapless.
 - Volume levelling (Android 9+): a compressor and limiter even out loud and quiet songs, no loudness tags needed.
 - Smart shuffle: favorites and often-played songs tend to come earlier; the same artist is never twice in a row when avoidable.
+- Skip silence: skips quiet stretches such as silent intros and outros.
+- Play when headphones connect: resumes on wired or Bluetooth headphones while Iris is running.
 
 **Sharing**
 - Playlist file (share icon), QR code (playlist ⋮ → Share as QR code; the other phone taps the scan icon next to ⚙ at the top, which needs Google Play services). Imports match the receiver's own copies by title + artist.
+- M3U: export a playlist for other players (playlist ⋮ → Export as M3U); Import (or opening an .m3u file) reads them, matching by file name, then artist and title.
 - "Share now playing" (player ⋮): a story-sized image of the cover and song.
 
 **Look**

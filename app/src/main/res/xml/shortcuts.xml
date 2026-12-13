@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long-press the app icon. Handled in MainActivity.handleIntent. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="resume" android:icon="@drawable/ic_s_play" android:shortcutShortLabel="@string/shortcut_resume">
+        <intent android:action="com.example.musicplayer.RESUME" android:targetPackage="com.example.musicplayer" android:targetClass="com.example.musicplayer.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="shuffle" android:icon="@drawable/ic_s_shuffle" android:shortcutShortLabel="@string/shortcut_shuffle">
+        <intent android:action="com.example.musicplayer.SHUFFLE_ALL" android:targetPackage="com.example.musicplayer" android:targetClass="com.example.musicplayer.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="favorites" android:icon="@drawable/ic_s_favorite" android:shortcutShortLabel="@string/shortcut_favorites">
+        <intent android:action="com.example.musicplayer.FAVORITES" android:targetPackage="com.example.musicplayer" android:targetClass="com.example.musicplayer.MainActivity" />
+    </shortcut>
+</shortcuts>

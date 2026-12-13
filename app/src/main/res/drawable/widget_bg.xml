@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- Widgets can't blur, so "glass" here is a dark translucent pane with a light edge. -->
+    <gradient android:angle="315" android:startColor="#E61A1530" android:endColor="#E60B1A24" />
+    <stroke android:width="1dp" android:color="#40FFFFFF" />
+    <corners android:radius="28dp" />
+</shape>

@@ -1,7 +1,80 @@
 # Changelog
 
 Every update to Iris (called Player until 0.3.1), from the first build to now. Each version is one round of changes; each line is one change.
-**32 versions, 192 changes.**
+**49 versions, 231 changes.**
+
+## 0.4.9 — Everyday comforts (12)
+1. Fast scroll: while you scroll a long list (songs, albums, artists), a handle appears on the right edge. Drag it to jump through the library, with the letter you're at beside it.
+2. Undo: hiding a song, folder or duplicate copies, removing a song from the queue, clearing the queue and deleting a playlist show an Undo bar at the top for a few seconds.
+3. Every song's ⋮ menu now has all the long-press actions (favorite, hide song, hide folder), wherever the song is listed.
+4. Skip silence (Settings → Sound & equalizer) skips quiet stretches, like the silent start and end of many downloads.
+5. Play when headphones connect (Settings → Sound & equalizer): plugging in headphones or connecting a Bluetooth headset resumes the music while Iris is running.
+6. Folders: browse your music by the folder it's in, from the Folders row in the Playlists tab.
+7. Recent searches: the search screen lists your last 8 searches that found something; tap one to search it again, or Clear.
+8. Albums can be sorted by title, artist, year or most played; album pages show the year.
+9. Playlists can be sorted by your order, name, newest or most songs.
+10. Long-press the Iris icon for Resume, Shuffle all and Favorites; and an Iris tile for Quick Settings plays and pauses (add it from the tile editor).
+11. M3U playlists: export any playlist for other players (playlist ⋮ → Export as M3U), and import M3U files from Import or by opening them in Iris. Songs are matched by file name, then by artist and title.
+12. Back 10 seconds and Forward 10 seconds in the player's ⋮ menu; the menu stays open for repeated taps.
+
+## 0.4.8 — Playlist pictures in backups (1)
+1. Backups now carry the pictures you chose for playlists, so they come back after a restore on another phone or a reinstall. Before, the playlists came back with no picture.
+
+## 0.4.7 — Backup resumes the right song (1)
+1. Restoring a backup on a phone that's missing some of its songs resumes the song you were on (or the next one that's here). Before, the queue lost the missing songs but kept its old place in it, so a different song came up.
+
+## 0.4.6 — Chips in view (1)
+1. A selected chip that sits past the edge of its row slides into view: the font in Settings → Theme, the search filters and the genre filter. Before, "Phone's font" could be selected with no chip looking selected, and the Lyrics filter was cut in half.
+
+## 0.4.5 — Long-press menu (2)
+1. The long-press menu opens all the way and one Back closes it. Before, the first Back only shrank it to half height.
+2. The long-press menu is solid, so the mini player and the edge of the bottom bar no longer show through its lower rows.
+
+## 0.4.4 — Room in landscape (1)
+1. Turned sideways, the mini player and the tabs sit side by side in one bar at the bottom, so the list gets most of the screen. Before, the two stacked took over half of it.
+
+## 0.4.3 — Tidier titles for duets (1)
+1. Tidy titles now also cleans up songs by more than one artist, like "Arsenik x Abyusif - Mongini" by Arsenik, Abyusif, which shows as "Mongini". 36 songs in this library were left untidied before; their lyrics move with them.
+
+## 0.4.2 — Shuffle and repeat you can read (2)
+1. Shuffle and repeat show a dot under the button when they're on, and are dimmed when off. Before, only the colour changed, and on grey or black-and-white covers on and off looked the same.
+2. The queue's shuffle button tells screen readers whether shuffle is on or off.
+
+## 0.4.1 — Resume where you were (1)
+1. If Iris is closed while playing (by Android, a crash, a restart or a flat battery), it comes back within 15 seconds of where the song was. Before, it went back to the start of the song.
+
+## 0.4.0 — Hidden songs list (1)
+1. Tapping Show on Settings → Hidden songs takes the song off the list straight away. Before, it was shown again in the library but stayed on the list until you left the screen.
+
+## 0.3.9 — Hiding the playing song (1)
+1. Hiding the song that's playing (or its folder, or duplicate copies) takes it out of the queue, so the next song starts. Before, it kept playing with no mini player or player in the app to stop it.
+
+## 0.3.8 — Lyrics from the files (3)
+1. Lyrics written inside an MP3 (its ID3 lyrics tag) are used when a song has none: 92 songs in this library carry real lyrics, many in Arabic and some synced. They work offline and with downloading off.
+2. The file comes first; lrclib.net only replaces its lyrics when the site has synced ones and the file's are plain. Lyrics already in the app are never replaced.
+3. Tags that hold no real lyrics are skipped: speech-to-text captions ("This is AI generated content"), "[Instrumental]" and stray characters.
+
+## 0.3.7 — Better lyrics search (4)
+1. When the lyrics service is busy (about half the time on a bad day), the app waits a moment and tries again instead of giving up until the song plays next.
+2. Titles that carry the name in both English letters and Arabic ("El Shams - الشمس") are searched as each half alone.
+3. Artist tags in two scripts ("JadaL | جدل") and "Featuring @name" in video titles no longer spoil the search.
+4. Songs the old search missed get another try straight away instead of after two weeks.
+
+## 0.3.6 — Right covers (1)
+1. Every song shows its own cover. Before, songs tagged with the same album name shared Android's one album picture, so about 90 downloads showed another song's cover (JET SET! showed 7OBI's).
+
+## 0.3.5 — Carousel fix (1)
+1. The cover carousel (mini player and full-screen player) no longer gets stuck between two songs, with the cover cut off and the next one poking in, after quick song changes; it also no longer stays on the old song after two changes in a row.
+
+## 0.3.4 — Battery and heat (5)
+1. The Dynamic island leaves while the screen is off and comes back when it turns on; before, it kept drawing about 25 times a second all through pocket listening.
+2. The island's bars stop while a full-screen app (a game or video) hides it.
+3. The animations and progress bars in the app stop while it's in the background, instead of ticking on unseen.
+4. The music level meter only measures while the island's bars are on screen.
+5. The playback service checks in once a second instead of ten times, unless crossfade or the sleep timer's fade needs it.
+
+## 0.3.3 — Crash fix (1)
+1. Fixed the app crashing over and over with shuffle on: smart shuffle's random order contradicted itself while sorting a large library. Since shuffle now stays on after a restart, it crashed on every launch.
 
 ## 0.3.2 — Iris icon (2)
 1. New app icon: an amethyst-to-cyan iris with fine fibres and a glass pupil, on Deep Space.
